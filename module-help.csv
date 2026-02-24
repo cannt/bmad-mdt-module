@@ -1,0 +1,5 @@
+module,phase,name,code,sequence,workflow-file,command,required,agent,options,description,output-location,outputs,
+mdt,anytime,Device Test,DT,,workflows/device-test/workflow.md,mdt_device_test,false,Validator,Create Mode,"Run device validation on current story or feature — builds, installs, tests, and documents results",test-artifacts,report,
+mdt,anytime,Device Status,DS,,workflows/device-status/workflow.md,mdt_device_status,false,Validator,Status Mode,"Check connected devices, device info, battery, and last test summary",,summary,
+mdt,anytime,Log Analysis,LA,,workflows/log-analysis/workflow.md,mdt_log_analysis,false,Validator,Analysis Mode,"Analyze logcat with pattern recognition and actionable fix suggestions",,diagnostics,
+mdt,anytime,Test Report,TR,,,mdt_test_report,false,Validator,Report Mode,"Regenerate standalone test report from last validation run",test-artifacts,report,
